@@ -1,0 +1,5 @@
+{
+  "method": "transit",
+  "habitableOnly": true,
+  "sort": "distance"
+}
