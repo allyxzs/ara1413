@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Exoplanets per discovery method">
+<rect width="880" height="460" fill="#120826"/>
+<text x="40" y="46" font-family="monospace" font-size="23" font-weight="700" fill="#faf5ff">ARA 1413 — Exoplanet Catalog · worlds per method</text>
+<text x="40" y="72" font-family="monospace" font-size="14" fill="#c4b5fd">19 famous worlds · light cap = in habitable zone</text>
+<rect x="98.0" y="130.0" width="114.0" height="260.0" rx="12" fill="#c084fc"/>
+<rect x="98.0" y="195.0" width="114.0" height="195.0" rx="12" fill="#f3e8ff"/>
+<text x="155.0" y="118.0" font-family="monospace" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">12</text>
+<text x="155.0" y="422" font-family="monospace" font-size="16" fill="#e9d5ff" text-anchor="middle">Transit</text>
+<rect x="288.0" y="281.7" width="114.0" height="108.3" rx="12" fill="#c084fc"/>
+<rect x="288.0" y="325.0" width="114.0" height="65.0" rx="12" fill="#f3e8ff"/>
+<text x="345.0" y="269.7" font-family="monospace" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="345.0" y="422" font-family="monospace" font-size="16" fill="#e9d5ff" text-anchor="middle">Radial velocity</text>
+<rect x="478.0" y="368.3" width="114.0" height="21.7" rx="12" fill="#c084fc"/>
+
+<text x="535.0" y="356.3" font-family="monospace" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="535.0" y="422" font-family="monospace" font-size="16" fill="#e9d5ff" text-anchor="middle">Direct imaging</text>
+<rect x="668.0" y="368.3" width="114.0" height="21.7" rx="12" fill="#c084fc"/>
+<rect x="668.0" y="368.3" width="114.0" height="21.7" rx="12" fill="#f3e8ff"/>
+<text x="725.0" y="356.3" font-family="monospace" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="725.0" y="422" font-family="monospace" font-size="16" fill="#e9d5ff" text-anchor="middle">Microlensing</text>
+<line x1="40" y1="390" x2="840" y2="390" stroke="#5b21b6" stroke-width="2"/>
+</svg>
